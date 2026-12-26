@@ -4,6 +4,8 @@
 
 A dark rust-brown cyberpunk theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a rain-soaked megatower scene. It includes a 4K animated intro and wallpaper loop, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/oxide-siren)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E05A5A?style=flat-square&labelColor=170F0B)](https://omarchy.org/)
 [![Dark Rust](https://img.shields.io/badge/Mode-Dark%20Rust-D98A4E?style=flat-square&labelColor=170F0B)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-78AAB8?style=flat-square&labelColor=170F0B)](#color-palette)
@@ -222,8 +224,8 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 
 ## Credits and license
 
-Artwork: `Oxide Siren / 鏽幕魅影` (`backgrounds/01-oxide-siren.jpeg`).
+Artwork: `Oxide Siren / 鏽幕魅影` (`backgrounds/01-oxide-siren.jpeg`). Inspired by an image from [dkpc69](https://civitai.com/user/dkpc69) on Civitai.
 
 Google Veo 3.1 generated the 1080p motion clip from the wallpaper, composited onto a Lanczos 4K wallpaper canvas with optical-flow loop blending.
 
-Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org/), [Ghostty](https://ghostty.org/), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).
+Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org), [Ghostty](https://ghostty.org), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).
