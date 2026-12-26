@@ -1,0 +1,97 @@
+# Oxide Siren (鏽幕魅影): btop dark theme
+# Dark oxidized rust-brown canvas, platinum ink, scanline slate-cyan telemetry,
+# and tungsten amber to siren crimson peak thresholds.
+
+# Main background
+theme[main_bg]="#1d130e"
+
+# Main text color
+theme[main_fg]="#e6dfd7"
+
+# Title color for boxes
+theme[title]="#c9beb4"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#e05a5a"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#513526"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f5f1ec"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#a8988b"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#c9beb4"
+
+# Background color of the percentage meters
+theme[meter_bg]="#170f0b"
+
+# Misc colors for processes box
+theme[proc_misc]="#78aab8"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#e05a5a"
+theme[mem_box]="#78aab8"
+theme[net_box]="#7e9ec4"
+theme[proc_box]="#dfb36b"
+
+# Box divider line and small boxes line color
+theme[div_line]="#4f372b"
+
+# Temperature graph color (glass patina -> tungsten amber -> siren crimson)
+theme[temp_start]="#8ca88a"
+theme[temp_mid]="#dfb36b"
+theme[temp_end]="#e25b5e"
+
+# CPU graph colors (scanline cyan -> holographic slate -> orchid reflection)
+theme[cpu_start]="#78aab8"
+theme[cpu_mid]="#7e9ec4"
+theme[cpu_end]="#c28bb5"
+
+# Mem/Disk free meter (glass patina -> scanline cyan -> holographic slate)
+theme[free_start]="#8ca88a"
+theme[free_mid]="#78aab8"
+theme[free_end]="#7e9ec4"
+
+# Mem/Disk cached meter (holographic slate -> orchid reflection -> tungsten amber)
+theme[cached_start]="#7e9ec4"
+theme[cached_mid]="#c28bb5"
+theme[cached_end]="#dfb36b"
+
+# Mem/Disk available meter (bright patina -> bright scanline -> bright slate)
+theme[available_start]="#a3bf9f"
+theme[available_mid]="#95c3d0"
+theme[available_end]="#9cb8da"
+
+# Mem/Disk used meter (tungsten amber -> rust oxide -> siren crimson)
+theme[used_start]="#dfb36b"
+theme[used_mid]="#d98a4e"
+theme[used_end]="#e25b5e"
+
+# Download graph colors (scanline cyan -> holographic slate -> bright scanline)
+theme[download_start]="#78aab8"
+theme[download_mid]="#7e9ec4"
+theme[download_end]="#95c3d0"
+
+# Upload graph colors (corten steel -> rust oxide -> tungsten amber)
+theme[upload_start]="#b8845f"
+theme[upload_mid]="#d98a4e"
+theme[upload_end]="#dfb36b"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#78aab8"
+theme[process_mid]="#dfb36b"
+theme[process_end]="#e25b5e"
+
+# Graph gradient colors (oxidized rust through scanline cyan to siren crimson)
+theme[gradient_color_0]="#1d130e"
+theme[gradient_color_1]="#291c15"
+theme[gradient_color_2]="#513526"
+theme[gradient_color_3]="#4f372b"
+theme[gradient_color_4]="#78aab8"
+theme[gradient_color_5]="#7e9ec4"
+theme[gradient_color_6]="#d98a4e"
+theme[gradient_color_7]="#e05a5a"

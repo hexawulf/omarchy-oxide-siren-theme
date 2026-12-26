@@ -1,0 +1,204 @@
+<div align="center">
+
+# Oxide Siren — 鏽幕魅影
+
+A dark rust-brown cyberpunk theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a rain-soaked megatower scene. It includes a 60 fps zoom intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
+
+[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E05A5A?style=flat-square&labelColor=170F0B)](https://omarchy.org/)
+[![Dark Rust](https://img.shields.io/badge/Mode-Dark%20Rust-D98A4E?style=flat-square&labelColor=170F0B)](#color-palette)
+[![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-78AAB8?style=flat-square&labelColor=170F0B)](#color-palette)
+[![Ghostty theme](https://img.shields.io/badge/Ghostty-Theme-7E9EC4?style=flat-square&labelColor=170F0B)](#ghostty-theme)
+[![Fastfetch layout](https://img.shields.io/badge/Fastfetch-Pixel%20Art-C28BB5?style=flat-square&labelColor=170F0B)](#fastfetch-layout)
+[![Zoom intro](https://img.shields.io/badge/Intro-60%20fps%20Zoom-8CA88A?style=flat-square&labelColor=170F0B)](#zoom-intro)
+[![MIT License](https://img.shields.io/badge/License-MIT-A8988B?style=flat-square&labelColor=170F0B)](LICENSE)
+
+</div>
+
+![Oxide Siren on a live Omarchy desktop with Neovim, Fastfetch, and btop](screenshots/desktop-hero.png)
+
+## Sector Nine
+
+Rain falls steady over the lower spans of Sector Nine. Above the wet iron footbridge, heavy girders bleed dark rust into the night haze. A tall combat frame stands by the steel rail. Its armored shell carries deep scars from old perimeter wars. Its head tilts upward.
+
+Across the chasm, a black megatower dominates the skyline. Fifty stories of dark glass hold a colossal projection of a woman. She wears a straight blue-black bob, silver eye shadow, and glossy crimson lips. Fine scanlines cut across her downward gaze. Late office windows glow warm amber right through her cheek and hair. The light exposes a hollow siren cast over steel and glass.
+
+The combat machine stays still. Its final combat order expired years ago. No target remains on the bridge. Alone in the drizzle, the rusted war machine watches the crimson siren burn through the dark.
+
+## Gallery
+
+| Ghostty, Neovim, ANSI swatches, and btop | Tiled workflow with Omarchy menu and notification |
+|---|---|
+| ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
+
+### Zoom intro preview
+
+The intro starts at 1.12x on the siren projection and the combat frame on the bridge. It eases out over 5 seconds at 60 fps and lands on the exact still wallpaper.
+
+![Zoom intro preview](screenshots/zoom-preview.webp)
+
+### Palette card
+
+![Oxide Siren palette card](screenshots/palette.png)
+
+## Color palette
+
+Each color comes from regional pigment samples of the wallpaper. The dark rust-brown canvas (`#1D130E`, `OKLCH L=0.198`) anchors every terminal and window in the oxidized iron overpass instead of flat black.
+
+Body text reaches 13.81:1 on the canvas, which passes WCAG 2.1 AAA. Selected text reaches 9.90:1 on its corroded iron wash (1.64:1 against the canvas). All six normal ANSI colors pass AA (at least 5.12:1) with a 36.0 degree minimum OKLCH hue separation. Top-bar accent (5.21:1) and muted labels (6.79:1) also pass AA.
+
+### Surfaces, text, and borders
+
+| Token | Use | Hex | OKLCH | On canvas | On bar | Artwork source |
+|---|---|---|---|---|---|---|
+| `background` | Main canvas | `#1D130E` | `oklch(0.198 0.0193 47.7)` | 1.00:1 | 1.04:1 | Oxidized iron overpass |
+| `lighter_background` | Cards and tooltips | `#291C15` | `oklch(0.240 0.0243 49.5)` | 1.10:1 | 1.15:1 | Lit iron girder flank |
+| `dark_background` | Top bar and Chromium frame | `#170F0B` | `oklch(0.178 0.0159 47.8)` | 1.04:1 | 1.00:1 | Deep overpass underside |
+| `darker_background` | Tracks and recessed wells | `#120B08` | `oklch(0.158 0.0139 45.2)` | 1.07:1 | 1.03:1 | Girder shadow crevice |
+| `selection` | Selected text and menu rows | `#513526` | `oklch(0.358 0.0474 48.9)` | 1.64:1 | 1.70:1 | Warm corroded iron wash |
+| `selection_foreground` | Text on a selection | `#F5F1EC` | `oklch(0.960 0.0079 73.7)` | 16.22:1 | 16.83:1 | Platinum eye-shadow glint |
+| `foreground` | Body text | `#E6DFD7` | `oklch(0.907 0.0132 71.3)` | 13.81:1 | 14.33:1 | Platinum shimmer highlight |
+| `bright_foreground` | Strong text | `#F5F1EC` | `oklch(0.960 0.0079 73.7)` | 16.22:1 | 16.83:1 | Specular highlight |
+| `light_foreground` | Secondary text | `#C9BEB4` | `oklch(0.808 0.0187 64.9)` | 9.99:1 | 10.37:1 | Pale rain-mist concrete |
+| `muted` | Comments and dim labels | `#A8988B` | `oklch(0.690 0.0266 61.5)` | 6.54:1 | 6.79:1 | Smoky concrete haze |
+| `accent` | Focus, cursor, and icons | `#E05A5A` | `oklch(0.641 0.1681 23.1)` | 5.02:1 | 5.21:1 | Glossy crimson siren lips |
+| active border, start | Focused window | `#E05A5A` | `oklch(0.641 0.1681 23.1)` | 5.02:1 | 5.21:1 | Siren crimson |
+| active border, end | Focused window | `#78AAB8` | `oklch(0.708 0.0567 217.1)` | 7.15:1 | 7.43:1 | Translucent LED scanlines |
+| inactive border | Other windows | `#4F372B` | `oklch(0.361 0.0399 47.6)` | 1.66:1 | 1.72:1 | Weathered girder iron |
+
+### Terminal colors
+
+| Slot | Name | Hex | OKLCH | On canvas | On bar | Artwork source |
+|---|---|---|---|---|---|---|
+| `0` | Black | `#2B1D16` | `oklch(0.246 0.0256 47.7)` | 1.12:1 | 1.16:1 | Dark girder iron |
+| `1` | Red | `#E25B5E` | `oklch(0.646 0.1687 21.8)` | 5.12:1 | 5.31:1 | Siren lips and warning beacons |
+| `2` | Green | `#8CA88A` | `oklch(0.702 0.0531 143.2)` | 7.02:1 | 7.28:1 | Nocturnal glass patina |
+| `3` | Yellow | `#DFB36B` | `oklch(0.791 0.1037 78.7)` | 9.38:1 | 9.73:1 | Tungsten office windows |
+| `4` | Blue | `#7E9EC4` | `oklch(0.689 0.0667 253.1)` | 6.58:1 | 6.83:1 | Blue-black bob sheen |
+| `5` | Magenta | `#C28BB5` | `oklch(0.704 0.0871 335.2)` | 6.65:1 | 6.90:1 | Crimson-to-slate reflection |
+| `6` | Cyan | `#78AAB8` | `oklch(0.708 0.0567 217.1)` | 7.15:1 | 7.43:1 | LED projection scanlines |
+| `7` | White | `#D6CDC4` | `oklch(0.853 0.0159 67.6)` | 11.62:1 | 12.07:1 | Warm overcast mist |
+| `8` | Bright black | `#918074` | `oklch(0.612 0.0274 57.4)` | 4.81:1 | 5.00:1 | Rusted bridge rail haze |
+| `9` | Bright red | `#F07878` | `oklch(0.711 0.1482 21.5)` | 6.65:1 | 6.91:1 | Lit siren lip gloss |
+| `10` | Bright green | `#A3BF9F` | `oklch(0.775 0.0541 141.6)` | 9.13:1 | 9.47:1 | Pale glass patina |
+| `11` | Bright yellow | `#EDD08E` | `oklch(0.867 0.0900 86.8)` | 12.17:1 | 12.63:1 | Bright office tungsten |
+| `12` | Bright blue | `#9CB8DA` | `oklch(0.773 0.0577 253.5)` | 8.93:1 | 9.27:1 | Holographic slate sheen |
+| `13` | Bright magenta | `#DAA6CE` | `oklch(0.785 0.0806 334.7)` | 8.97:1 | 9.31:1 | Soft orchid reflection |
+| `14` | Bright cyan | `#95C3D0` | `oklch(0.789 0.0518 217.0)` | 9.55:1 | 9.91:1 | Bright scanline edge |
+| `15` | Bright white | `#F5F1EC` | `oklch(0.960 0.0079 73.7)` | 16.22:1 | 16.83:1 | Silver eye-shadow glint |
+| `orange` | Orange | `#D98A4E` | `oklch(0.704 0.1228 56.3)` | 6.68:1 | 6.94:1 | Rust oxide and sodium haze |
+| `brown` | Brown | `#B8845F` | `oklch(0.656 0.0821 56.2)` | 5.65:1 | 5.86:1 | Weathered corten steel |
+
+## Install
+
+### Omarchy Marketplace
+
+Copy the install command from the theme page on the [Omarchy Theme Marketplace](https://themes.omarchy.org/). You can also open **Install > Style > Theme** in the Omarchy menu and paste the repository address.
+
+```bash
+omarchy theme install https://github.com/hexawulf/omarchy-oxide-siren-theme
+```
+
+### Direct Git URL
+
+```bash
+omarchy-theme-install https://github.com/hexawulf/omarchy-oxide-siren-theme
+```
+
+Both commands apply the theme right away. To select it again later, run `omarchy theme set oxide-siren`.
+
+### Marketplace core checkout vs extras
+
+A Marketplace install copies only the core theme files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`). The theme is complete with those files, because Omarchy generates every app config from `colors.toml` and never runs executable root configs.
+
+The standalone Ghostty theme and the Fastfetch layout live in `extras/` as data files only. All helper scripts and hooks live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). Those scripts download any file missing after a Marketplace install.
+
+## Extras
+
+Clone the helper scripts repository first:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+```
+
+Every install script supports `--dry-run` to preview changes without modifying files.
+
+### Ghostty theme
+
+This script copies `oxide-siren` into `~/.config/ghostty/themes/` and adds an Omarchy hook. Ghostty switches to this palette automatically when Oxide Siren is active.
+
+```bash
+./ghostty-theme.sh install oxide-siren --dry-run
+./ghostty-theme.sh install oxide-siren
+```
+
+To use the Ghostty theme without Omarchy, clone this repository and copy the theme file:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-oxide-siren-theme
+mkdir -p ~/.config/ghostty/themes
+cp omarchy-oxide-siren-theme/extras/ghostty/oxide-siren ~/.config/ghostty/themes/oxide-siren
+```
+
+Then add this line to `~/.config/ghostty/config`:
+
+```ini
+theme = oxide-siren
+```
+
+### Fastfetch layout
+
+The Fastfetch layout draws the armored combat robot and scanlined siren megatower in 36x32 half-block pixel art. It needs a Nerd Font and a terminal with true color.
+
+```bash
+./fastfetch-theme.sh install oxide-siren --dry-run
+./fastfetch-theme.sh install oxide-siren
+```
+
+For smaller terminals or laptop half-screens (61 columns by 18 rows), add `--compact`:
+
+```bash
+./fastfetch-theme.sh install oxide-siren --compact
+```
+
+The script saves your existing config as `default.jsonc` and restores it when you switch to a theme without a custom layout.
+
+### Zoom intro
+
+Omarchy plays `backgrounds/intros/01-oxide-siren.mp4` automatically on login and theme switches. You do not need an extra install step.
+
+To render the intro at another size such as 4K, run `render-intro.sh` (requires `ffmpeg`):
+
+```bash
+./render-intro.sh oxide-siren --res 3840x2160
+```
+
+To disable all Omarchy intros, run `omarchy theme bg intro disable`.
+
+### Remove the extras
+
+```bash
+./ghostty-theme.sh uninstall oxide-siren
+./fastfetch-theme.sh uninstall oxide-siren
+```
+
+## Included files
+
+| Path | Content |
+|---|---|
+| `colors.toml` | Core palette for Omarchy 4.6 (zero denied root configs) |
+| `shell.toml` | Omarchy Shell bar, launcher, menu, notification, and lock colors |
+| `btop.theme` | Matching dark rust and scanline-cyan gradients for btop |
+| `chromium.theme` | Browser frame color (`23,15,11`) matching `dark_background` |
+| `backgrounds/01-oxide-siren.jpeg` | Source wallpaper, 2720x1530 |
+| `backgrounds/intros/01-oxide-siren.mp4` | Zoom intro, 2560x1440, 60 fps, 5 seconds, no audio |
+| `preview.png` | Desktop hero preview for Omarchy Marketplace |
+| `extras/ghostty/oxide-siren` | Standalone Ghostty 16-color theme (1:1 parity with `colors.toml`) |
+| `extras/fastfetch/` | Full and compact pixel-art Fastfetch layouts (data only) |
+| `screenshots/` | Desktop hero, coding, tiled workflow, zoom WebP preview, and palette card |
+
+## Credits and license
+
+Artwork: `Oxide Siren / 鏽幕魅影` (`backgrounds/01-oxide-siren.jpeg`).
+
+Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org/), [Ghostty](https://ghostty.org/), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).

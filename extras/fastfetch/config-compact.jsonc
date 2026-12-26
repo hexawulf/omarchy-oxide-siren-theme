@@ -1,0 +1,95 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file-raw",
+    "source": "~/.config/fastfetch/themes/oxide-siren/logo-compact.txt",
+    "padding": {
+      "top": 1,
+      "right": 2,
+      "left": 1
+    }
+  },
+  "display": {
+    "disableLinewrap": true,
+    "separator": "  "
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[1;38;2;226;91;94m鏽幕魅影  Oxide Siren\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;79;55;43m┌────────────────────────────┐\u001b[0m"
+    },
+    {
+      "type": "command",
+      "text": "version=$(omarchy-version) && echo \"Omarchy $version\"",
+      "key": "",
+      "keyColor": "38;2;120;170;184"
+    },
+    {
+      "type": "kernel",
+      "key": "",
+      "keyColor": "38;2;120;170;184"
+    },
+    {
+      "type": "wm",
+      "key": "",
+      "keyColor": "38;2;120;170;184"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖",
+      "keyColor": "38;2;120;170;184"
+    },
+    {
+      "type": "cpu",
+      "format": "{name}",
+      "key": "",
+      "keyColor": "38;2;226;91;94"
+    },
+    {
+      "type": "gpu",
+      "detectionMethod": "pci",
+      "format": "{name}",
+      "key": "",
+      "keyColor": "38;2;226;91;94"
+    },
+    {
+      "type": "display",
+      "key": "󱄄",
+      "keyColor": "38;2;226;91;94",
+      "format": "{width}x{height} @ {refresh-rate} Hz"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊",
+      "keyColor": "38;2;226;91;94",
+      "folders": "/",
+      "format": "{size-used} / {size-total} ({size-percentage})"
+    },
+    {
+      "type": "memory",
+      "key": "",
+      "keyColor": "38;2;226;91;94"
+    },
+    {
+      "type": "command",
+      "text": "up=$(cut -d. -f1 /proc/uptime); d=$((up / 86400)); h=$((up % 86400 / 3600)); m=$((up % 3600 / 60)); if [ \"$d\" -gt 0 ]; then omarchy-i18n agents.durationDaysHours \"$d\" \"$h\"; elif [ \"$h\" -gt 0 ]; then omarchy-i18n battery.durationHoursMinutes \"$h\" \"$m\"; else omarchy-i18n battery.durationMinutes \"$m\"; fi",
+      "key": "󱫐",
+      "keyColor": "38;2;223;179;107"
+    },
+    {
+      "type": "command",
+      "text": "theme=$(omarchy-theme-current); printf '%s  \\033[38;2;230;223;215m●\\033[38;2;126;158;196m●\\033[38;2;120;170;184m●\\033[38;2;140;168;138m●\\033[38;2;223;179;107m●\\033[38;2;226;91;94m●\\033[38;2;194;139;181m●\\033[38;2;149;195;208m●\\033[38;2;156;184;218m●\\033[0m\\n' \"$theme\"",
+      "key": "󰸌",
+      "keyColor": "38;2;223;179;107"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;79;55;43m└────────────────────────────┘\u001b[0m"
+    }
+  ]
+}

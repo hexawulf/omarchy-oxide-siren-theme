@@ -1,0 +1,41 @@
+# Oxide Siren (鏽幕魅影): standalone dark theme for Ghostty
+# Dark oxidized rust-brown canvas (#1D130E), platinum-silver ink (#E6DFD7),
+# glossy crimson cursor (#E05A5A), scanline cyan, holographic slate, and tungsten amber.
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/oxide-siren ~/.config/ghostty/themes/oxide-siren
+#
+# Activate in ~/.config/ghostty/config:
+#   theme = oxide-siren
+
+background = #1D130E
+foreground = #E6DFD7
+
+cursor-color = #E05A5A
+cursor-text = #1D130E
+
+selection-background = #513526
+selection-foreground = #F5F1EC
+
+split-divider-color = #4F372B
+
+# Normal colors (0-7)
+palette = 0=#2B1D16
+palette = 1=#E25B5E
+palette = 2=#8CA88A
+palette = 3=#DFB36B
+palette = 4=#7E9EC4
+palette = 5=#C28BB5
+palette = 6=#78AAB8
+palette = 7=#D6CDC4
+
+# Bright colors (8-15)
+palette = 8=#918074
+palette = 9=#F07878
+palette = 10=#A3BF9F
+palette = 11=#EDD08E
+palette = 12=#9CB8DA
+palette = 13=#DAA6CE
+palette = 14=#95C3D0
+palette = 15=#F5F1EC

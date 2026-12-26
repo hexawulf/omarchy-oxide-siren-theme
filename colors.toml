@@ -1,0 +1,43 @@
+# Oxide Siren (鏽幕魅影)
+# Dark oxidized rust-brown canvas, platinum-silver ink, glossy crimson siren accent,
+# scanline slate-cyan, and warm tungsten amber window glow.
+
+mode = "dark"
+
+accent = "#e05a5a"
+selection = "#513526"
+selection_foreground = "#f5f1ec"
+muted = "#a8988b"
+
+hyprland_active_border = "rgba(e05a5aee) rgba(78aab8ee) 45deg"
+hyprland_inactive_border = "rgba(4f372bcc)"
+
+background = "#1d130e"
+dark_background = "#170f0b"
+darker_background = "#120b08"
+lighter_background = "#291c15"
+
+foreground = "#e6dfd7"
+dark_foreground = "#a8988b"
+light_foreground = "#c9beb4"
+bright_foreground = "#f5f1ec"
+
+red = "#e25b5e"
+yellow = "#dfb36b"
+orange = "#d98a4e"
+green = "#8ca88a"
+cyan = "#78aab8"
+blue = "#7e9ec4"
+magenta = "#c28bb5"
+brown = "#b8845f"
+
+bright_red = "#f07878"
+bright_yellow = "#edd08e"
+bright_green = "#a3bf9f"
+bright_cyan = "#95c3d0"
+bright_blue = "#9cb8da"
+bright_magenta = "#daa6ce"
+
+icon_mark = "#e05a5a"
+splash_accent = "#e05a5a"
+splash_foreground = "#e6dfd7"
