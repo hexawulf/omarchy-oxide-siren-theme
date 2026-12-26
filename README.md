@@ -2,14 +2,14 @@
 
 # Oxide Siren — 鏽幕魅影
 
-A dark rust-brown cyberpunk theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a rain-soaked megatower scene. It includes a 60 fps zoom intro, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
+A dark rust-brown cyberpunk theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a rain-soaked megatower scene. It includes a 4K animated intro and wallpaper loop, a standalone [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E05A5A?style=flat-square&labelColor=170F0B)](https://omarchy.org/)
 [![Dark Rust](https://img.shields.io/badge/Mode-Dark%20Rust-D98A4E?style=flat-square&labelColor=170F0B)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-78AAB8?style=flat-square&labelColor=170F0B)](#color-palette)
 [![Ghostty theme](https://img.shields.io/badge/Ghostty-Theme-7E9EC4?style=flat-square&labelColor=170F0B)](#ghostty-theme)
 [![Fastfetch layout](https://img.shields.io/badge/Fastfetch-Pixel%20Art-C28BB5?style=flat-square&labelColor=170F0B)](#fastfetch-layout)
-[![Zoom intro](https://img.shields.io/badge/Intro-60%20fps%20Zoom-8CA88A?style=flat-square&labelColor=170F0B)](#zoom-intro)
+[![4K Animated Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-8CA88A?style=flat-square&labelColor=170F0B)](#4k-animated-intro-and-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-A8988B?style=flat-square&labelColor=170F0B)](LICENSE)
 
 </div>
@@ -30,15 +30,37 @@ The combat machine stays still. Its final combat order expired years ago. No tar
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### Zoom intro preview
+### 4K animated intro and loop
 
-The intro starts at 1.12x on the siren projection and the combat frame on the bridge. It eases out over 5 seconds at 60 fps and lands on the exact still wallpaper.
+The armored robot slowly lifts its head to gaze up into the holographic woman's silver-shadowed eyes and settles its shoulders in a quiet shift. Across the chasm, the colossal projection answers with one slow blink before the robot lowers its head back to its first pose.
 
-![Zoom intro preview](screenshots/zoom-preview.webp)
+The same 3840x2160 video (`24 fps`, `8 seconds`, no audio) powers both the boot intro and the live wallpaper loop. It starts and ends on the exact still wallpaper. You can [turn the animated wallpaper off or on](#turn-the-animated-wallpaper-on-or-off) with one command.
+
+![4K animated wallpaper preview](screenshots/loop-preview.webp)
 
 ### Palette card
 
 ![Oxide Siren palette card](screenshots/palette.png)
+
+## Turn the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Color palette
 
@@ -108,7 +130,7 @@ Both commands apply the theme right away. To select it again later, run `omarchy
 
 ### Marketplace core checkout vs extras
 
-A Marketplace install copies only the core theme files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`). The theme is complete with those files, because Omarchy generates every app config from `colors.toml` and never runs executable root configs.
+A Marketplace install copies only the core theme files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`). The theme is complete with those files, because Omarchy generates every app config from `colors.toml` and never runs executable root configs.
 
 The standalone Ghostty theme and the Fastfetch layout live in `extras/` as data files only. All helper scripts and hooks live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). Those scripts download any file missing after a Marketplace install.
 
@@ -163,11 +185,11 @@ For smaller terminals or laptop half-screens (61 columns by 18 rows), add `--com
 
 The script saves your existing config as `default.jsonc` and restores it when you switch to a theme without a custom layout.
 
-### Zoom intro
+### Animated intro and loop
 
-Omarchy plays `backgrounds/intros/01-oxide-siren.mp4` automatically on login and theme switches. You do not need an extra install step.
+Omarchy plays `backgrounds/intros/01-oxide-siren.mp4` automatically on login and theme switches, then hands off to `backgrounds/loops/01-oxide-siren.mp4`. You do not need an extra install step.
 
-To render the intro at another size such as 4K, run `render-intro.sh` (requires `ffmpeg`):
+If you prefer a subtle 60 fps camera zoom intro instead, render one with `render-intro.sh` (requires `ffmpeg`):
 
 ```bash
 ./render-intro.sh oxide-siren --res 3840x2160
@@ -191,14 +213,17 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 | `btop.theme` | Matching dark rust and scanline-cyan gradients for btop |
 | `chromium.theme` | Browser frame color (`23,15,11`) matching `dark_background` |
 | `backgrounds/01-oxide-siren.jpeg` | Source wallpaper, 2720x1530 |
-| `backgrounds/intros/01-oxide-siren.mp4` | Zoom intro, 2560x1440, 60 fps, 5 seconds, no audio |
+| `backgrounds/intros/01-oxide-siren.mp4` | 4K animated intro, 3840x2160, 24 fps, 8 seconds, no audio |
+| `backgrounds/loops/01-oxide-siren.mp4` | 4K animated wallpaper loop, 3840x2160, 24 fps, 8 seconds, no audio |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/oxide-siren` | Standalone Ghostty 16-color theme (1:1 parity with `colors.toml`) |
 | `extras/fastfetch/` | Full and compact pixel-art Fastfetch layouts (data only) |
-| `screenshots/` | Desktop hero, coding, tiled workflow, zoom WebP preview, and palette card |
+| `screenshots/` | Desktop hero, coding, tiled workflow, loop WebP preview, and palette card |
 
 ## Credits and license
 
 Artwork: `Oxide Siren / 鏽幕魅影` (`backgrounds/01-oxide-siren.jpeg`).
+
+Google Veo 3.1 generated the 1080p motion clip from the wallpaper, composited onto a Lanczos 4K wallpaper canvas with optical-flow loop blending.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org/), [Ghostty](https://ghostty.org/), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).
