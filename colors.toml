@@ -1,6 +1,6 @@
 # Oxide Siren (鏽幕魅影)
-# Dark oxidized rust-brown canvas, platinum-silver ink, glossy crimson siren accent,
-# scanline slate-cyan, and warm tungsten amber window glow.
+# Dark rust-brown canvas, platinum ink, crimson accent,
+# scanline cyan, and tungsten amber window light.
 
 mode = "dark"
 
@@ -9,7 +9,7 @@ selection = "#513526"
 selection_foreground = "#f5f1ec"
 muted = "#a8988b"
 
-hyprland_active_border = "rgba(e05a5aee) rgba(78aab8ee) 45deg"
+hyprland_active_border = "rgba(e05a5aee) rgba(4d98a8ee) 45deg"
 hyprland_inactive_border = "rgba(4f372bcc)"
 
 background = "#1d130e"
@@ -25,18 +25,18 @@ bright_foreground = "#f5f1ec"
 red = "#e25b5e"
 yellow = "#dfb36b"
 orange = "#d98a4e"
-green = "#8ca88a"
-cyan = "#78aab8"
-blue = "#7e9ec4"
-magenta = "#c28bb5"
+green = "#93b88f"
+cyan = "#4d98a8"
+blue = "#94a9e4"
+magenta = "#dc93c0"
 brown = "#b8845f"
 
 bright_red = "#f07878"
 bright_yellow = "#edd08e"
-bright_green = "#a3bf9f"
-bright_cyan = "#95c3d0"
-bright_blue = "#9cb8da"
-bright_magenta = "#daa6ce"
+bright_green = "#abcda6"
+bright_cyan = "#72b7c6"
+bright_blue = "#b3c4f2"
+bright_magenta = "#ecb2d5"
 
 icon_mark = "#e05a5a"
 splash_accent = "#e05a5a"

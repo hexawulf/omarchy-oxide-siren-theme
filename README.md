@@ -8,10 +8,10 @@ A dark rust-brown cyberpunk theme for [Omarchy Linux](https://omarchy.org/) 4.6,
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E05A5A?style=flat-square&labelColor=170F0B)](https://omarchy.org/)
 [![Dark Rust](https://img.shields.io/badge/Mode-Dark%20Rust-D98A4E?style=flat-square&labelColor=170F0B)](#color-palette)
-[![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-78AAB8?style=flat-square&labelColor=170F0B)](#color-palette)
-[![Ghostty theme](https://img.shields.io/badge/Ghostty-Theme-7E9EC4?style=flat-square&labelColor=170F0B)](#ghostty-theme)
-[![Fastfetch layout](https://img.shields.io/badge/Fastfetch-Pixel%20Art-C28BB5?style=flat-square&labelColor=170F0B)](#fastfetch-layout)
-[![4K Animated Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-8CA88A?style=flat-square&labelColor=170F0B)](#4k-animated-intro-and-loop)
+[![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-4D98A8?style=flat-square&labelColor=170F0B)](#color-palette)
+[![Ghostty theme](https://img.shields.io/badge/Ghostty-Theme-94A9E4?style=flat-square&labelColor=170F0B)](#ghostty-theme)
+[![Fastfetch layout](https://img.shields.io/badge/Fastfetch-Pixel%20Art-DC93C0?style=flat-square&labelColor=170F0B)](#fastfetch-layout)
+[![4K Animated Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-93B88F?style=flat-square&labelColor=170F0B)](#4k-animated-intro-and-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-A8988B?style=flat-square&labelColor=170F0B)](LICENSE)
 
 </div>
@@ -68,7 +68,7 @@ The switch works for every Omarchy theme with an animated wallpaper. It stays se
 
 Each color comes from regional pigment samples of the wallpaper. The dark rust-brown canvas (`#1D130E`, `OKLCH L=0.198`) anchors every terminal and window in the oxidized iron overpass instead of flat black.
 
-Body text reaches 13.81:1 on the canvas, which passes WCAG 2.1 AAA. Selected text reaches 9.90:1 on its corroded iron wash (1.64:1 against the canvas). All six normal ANSI colors pass AA (at least 5.12:1) with a 36.0 degree minimum OKLCH hue separation. Top-bar accent (5.21:1) and muted labels (6.79:1) also pass AA.
+Body text reaches 13.81:1 on the canvas, which passes WCAG 2.1 AAA. Selected text reaches 9.90:1 on its corroded iron wash (1.64:1 against the canvas). All six normal ANSI colors pass AA (at least 5.12:1) with a 39.4 degree minimum OKLCH hue separation. Blue, cyan, and magenta differ in hue and lightness, so they stay apart in simulated red-green color blindness. Top-bar accent (5.21:1) and muted labels (6.79:1) also pass AA.
 
 ### Surfaces, text, and borders
 
@@ -86,7 +86,7 @@ Body text reaches 13.81:1 on the canvas, which passes WCAG 2.1 AAA. Selected tex
 | `muted` | Comments and dim labels | `#A8988B` | `oklch(0.690 0.0266 61.5)` | 6.54:1 | 6.79:1 | Smoky concrete haze |
 | `accent` | Focus, cursor, and icons | `#E05A5A` | `oklch(0.641 0.1681 23.1)` | 5.02:1 | 5.21:1 | Glossy crimson siren lips |
 | active border, start | Focused window | `#E05A5A` | `oklch(0.641 0.1681 23.1)` | 5.02:1 | 5.21:1 | Siren crimson |
-| active border, end | Focused window | `#78AAB8` | `oklch(0.708 0.0567 217.1)` | 7.15:1 | 7.43:1 | Translucent LED scanlines |
+| active border, end | Focused window | `#4D98A8` | `oklch(0.638 0.0779 213.4)` | 5.53:1 | 5.74:1 | Translucent LED scanlines |
 | inactive border | Other windows | `#4F372B` | `oklch(0.361 0.0399 47.6)` | 1.66:1 | 1.72:1 | Weathered girder iron |
 
 ### Terminal colors
@@ -95,19 +95,19 @@ Body text reaches 13.81:1 on the canvas, which passes WCAG 2.1 AAA. Selected tex
 |---|---|---|---|---|---|---|
 | `0` | Black | `#2B1D16` | `oklch(0.246 0.0256 47.7)` | 1.12:1 | 1.16:1 | Dark girder iron |
 | `1` | Red | `#E25B5E` | `oklch(0.646 0.1687 21.8)` | 5.12:1 | 5.31:1 | Siren lips and warning beacons |
-| `2` | Green | `#8CA88A` | `oklch(0.702 0.0531 143.2)` | 7.02:1 | 7.28:1 | Nocturnal glass patina |
+| `2` | Green | `#93B88F` | `oklch(0.744 0.0704 142.3)` | 8.24:1 | 8.56:1 | Nocturnal glass patina |
 | `3` | Yellow | `#DFB36B` | `oklch(0.791 0.1037 78.7)` | 9.38:1 | 9.73:1 | Tungsten office windows |
-| `4` | Blue | `#7E9EC4` | `oklch(0.689 0.0667 253.1)` | 6.58:1 | 6.83:1 | Blue-black bob sheen |
-| `5` | Magenta | `#C28BB5` | `oklch(0.704 0.0871 335.2)` | 6.65:1 | 6.90:1 | Crimson-to-slate reflection |
-| `6` | Cyan | `#78AAB8` | `oklch(0.708 0.0567 217.1)` | 7.15:1 | 7.43:1 | LED projection scanlines |
+| `4` | Blue | `#94A9E4` | `oklch(0.741 0.0890 269.1)` | 7.86:1 | 8.16:1 | Blue-black bob sheen |
+| `5` | Magenta | `#DC93C0` | `oklch(0.750 0.1048 342.4)` | 7.80:1 | 8.09:1 | Crimson-to-slate reflection |
+| `6` | Cyan | `#4D98A8` | `oklch(0.638 0.0779 213.4)` | 5.53:1 | 5.74:1 | LED projection scanlines |
 | `7` | White | `#D6CDC4` | `oklch(0.853 0.0159 67.6)` | 11.62:1 | 12.07:1 | Warm overcast mist |
 | `8` | Bright black | `#918074` | `oklch(0.612 0.0274 57.4)` | 4.81:1 | 5.00:1 | Rusted bridge rail haze |
 | `9` | Bright red | `#F07878` | `oklch(0.711 0.1482 21.5)` | 6.65:1 | 6.91:1 | Lit siren lip gloss |
-| `10` | Bright green | `#A3BF9F` | `oklch(0.775 0.0541 141.6)` | 9.13:1 | 9.47:1 | Pale glass patina |
+| `10` | Bright green | `#ABCDA6` | `oklch(0.813 0.0650 141.5)` | 10.43:1 | 10.83:1 | Pale glass patina |
 | `11` | Bright yellow | `#EDD08E` | `oklch(0.867 0.0900 86.8)` | 12.17:1 | 12.63:1 | Bright office tungsten |
-| `12` | Bright blue | `#9CB8DA` | `oklch(0.773 0.0577 253.5)` | 8.93:1 | 9.27:1 | Holographic slate sheen |
-| `13` | Bright magenta | `#DAA6CE` | `oklch(0.785 0.0806 334.7)` | 8.97:1 | 9.31:1 | Soft orchid reflection |
-| `14` | Bright cyan | `#95C3D0` | `oklch(0.789 0.0518 217.0)` | 9.55:1 | 9.91:1 | Bright scanline edge |
+| `12` | Bright blue | `#B3C4F2` | `oklch(0.823 0.0676 269.0)` | 10.50:1 | 10.90:1 | Holographic slate sheen |
+| `13` | Bright magenta | `#ECB2D5` | `oklch(0.827 0.0809 342.2)` | 10.33:1 | 10.72:1 | Soft orchid reflection |
+| `14` | Bright cyan | `#72B7C6` | `oklch(0.739 0.0728 213.0)` | 8.08:1 | 8.39:1 | Bright scanline edge |
 | `15` | Bright white | `#F5F1EC` | `oklch(0.960 0.0079 73.7)` | 16.22:1 | 16.83:1 | Silver eye-shadow glint |
 | `orange` | Orange | `#D98A4E` | `oklch(0.704 0.1228 56.3)` | 6.68:1 | 6.94:1 | Rust oxide and sodium haze |
 | `brown` | Brown | `#B8845F` | `oklch(0.656 0.0821 56.2)` | 5.65:1 | 5.86:1 | Weathered corten steel |

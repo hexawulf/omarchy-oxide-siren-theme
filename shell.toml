@@ -12,7 +12,7 @@ size-horizontal = 26
 size-vertical = 28
 
 [hyprland]
-active-border = "rgba(e05a5aee) rgba(78aab8ee) 45deg"
+active-border = "rgba(e05a5aee) rgba(4d98a8ee) 45deg"
 active-border-foreground = "#e05a5a"
 
 [controls]
@@ -31,7 +31,7 @@ focus-fill-alpha = 0.16
 focus-border = "#e05a5a"
 focus-border-width = 1
 focus-border-alpha = 0.88
-selected-color = "#78aab8"
+selected-color = "#4d98a8"
 selected-fill-alpha = 0.20
 selected-border = "#e05a5a"
 selected-border-width = 1
@@ -68,7 +68,7 @@ text = "#e6dfd7"
 border = "#e05a5a"
 border-alpha = 0.95
 border-width = 2
-countdown = "#78aab8"
+countdown = "#4d98a8"
 
 [launcher]
 background = "#1d130e"
@@ -120,7 +120,7 @@ border = "#4f372b"
 border-active = "#e05a5a"
 border-error = "#e25b5e"
 border-alpha = 1.0
-selection = "#78aab8"
+selection = "#4d98a8"
 selection-alpha = 0.45
 
 [image-picker]

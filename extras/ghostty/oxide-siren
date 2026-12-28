@@ -23,19 +23,19 @@ split-divider-color = #4F372B
 # Normal colors (0-7)
 palette = 0=#2B1D16
 palette = 1=#E25B5E
-palette = 2=#8CA88A
+palette = 2=#93B88F
 palette = 3=#DFB36B
-palette = 4=#7E9EC4
-palette = 5=#C28BB5
-palette = 6=#78AAB8
+palette = 4=#94A9E4
+palette = 5=#DC93C0
+palette = 6=#4D98A8
 palette = 7=#D6CDC4
 
 # Bright colors (8-15)
 palette = 8=#918074
 palette = 9=#F07878
-palette = 10=#A3BF9F
+palette = 10=#ABCDA6
 palette = 11=#EDD08E
-palette = 12=#9CB8DA
-palette = 13=#DAA6CE
-palette = 14=#95C3D0
+palette = 12=#B3C4F2
+palette = 13=#ECB2D5
+palette = 14=#72B7C6
 palette = 15=#F5F1EC

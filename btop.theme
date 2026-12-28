@@ -30,41 +30,41 @@ theme[graph_text]="#c9beb4"
 theme[meter_bg]="#170f0b"
 
 # Misc colors for processes box
-theme[proc_misc]="#78aab8"
+theme[proc_misc]="#4d98a8"
 
 # CPU, Memory, Network, Proc box outline colors
 theme[cpu_box]="#e05a5a"
-theme[mem_box]="#78aab8"
-theme[net_box]="#7e9ec4"
+theme[mem_box]="#4d98a8"
+theme[net_box]="#94a9e4"
 theme[proc_box]="#dfb36b"
 
 # Box divider line and small boxes line color
 theme[div_line]="#4f372b"
 
 # Temperature graph color (glass patina -> tungsten amber -> siren crimson)
-theme[temp_start]="#8ca88a"
+theme[temp_start]="#93b88f"
 theme[temp_mid]="#dfb36b"
 theme[temp_end]="#e25b5e"
 
 # CPU graph colors (scanline cyan -> holographic slate -> orchid reflection)
-theme[cpu_start]="#78aab8"
-theme[cpu_mid]="#7e9ec4"
-theme[cpu_end]="#c28bb5"
+theme[cpu_start]="#4d98a8"
+theme[cpu_mid]="#94a9e4"
+theme[cpu_end]="#dc93c0"
 
 # Mem/Disk free meter (glass patina -> scanline cyan -> holographic slate)
-theme[free_start]="#8ca88a"
-theme[free_mid]="#78aab8"
-theme[free_end]="#7e9ec4"
+theme[free_start]="#93b88f"
+theme[free_mid]="#4d98a8"
+theme[free_end]="#94a9e4"
 
 # Mem/Disk cached meter (holographic slate -> orchid reflection -> tungsten amber)
-theme[cached_start]="#7e9ec4"
-theme[cached_mid]="#c28bb5"
+theme[cached_start]="#94a9e4"
+theme[cached_mid]="#dc93c0"
 theme[cached_end]="#dfb36b"
 
 # Mem/Disk available meter (bright patina -> bright scanline -> bright slate)
-theme[available_start]="#a3bf9f"
-theme[available_mid]="#95c3d0"
-theme[available_end]="#9cb8da"
+theme[available_start]="#abcda6"
+theme[available_mid]="#72b7c6"
+theme[available_end]="#b3c4f2"
 
 # Mem/Disk used meter (tungsten amber -> rust oxide -> siren crimson)
 theme[used_start]="#dfb36b"
@@ -72,9 +72,9 @@ theme[used_mid]="#d98a4e"
 theme[used_end]="#e25b5e"
 
 # Download graph colors (scanline cyan -> holographic slate -> bright scanline)
-theme[download_start]="#78aab8"
-theme[download_mid]="#7e9ec4"
-theme[download_end]="#95c3d0"
+theme[download_start]="#4d98a8"
+theme[download_mid]="#94a9e4"
+theme[download_end]="#72b7c6"
 
 # Upload graph colors (corten steel -> rust oxide -> tungsten amber)
 theme[upload_start]="#b8845f"
@@ -82,7 +82,7 @@ theme[upload_mid]="#d98a4e"
 theme[upload_end]="#dfb36b"
 
 # Process box color gradient for threads, mem and cpu usage
-theme[process_start]="#78aab8"
+theme[process_start]="#4d98a8"
 theme[process_mid]="#dfb36b"
 theme[process_end]="#e25b5e"
 
@@ -91,7 +91,7 @@ theme[gradient_color_0]="#1d130e"
 theme[gradient_color_1]="#291c15"
 theme[gradient_color_2]="#513526"
 theme[gradient_color_3]="#4f372b"
-theme[gradient_color_4]="#78aab8"
-theme[gradient_color_5]="#7e9ec4"
+theme[gradient_color_4]="#4d98a8"
+theme[gradient_color_5]="#94a9e4"
 theme[gradient_color_6]="#d98a4e"
 theme[gradient_color_7]="#e05a5a"
