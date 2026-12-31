@@ -172,7 +172,7 @@ theme = oxide-siren
 
 ### Fastfetch layout
 
-The Fastfetch layout draws the armored combat robot and scanlined siren megatower in 36x32 half-block pixel art. It needs a Nerd Font and a terminal with true color.
+The Fastfetch layout draws the armored combat robot beside a lighted megatower in 36x32 half-block pixel art. It needs a Nerd Font and a terminal with true color.
 
 ```bash
 ./fastfetch-theme.sh install oxide-siren --dry-run
